@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 04:35 UTC",
+ "generated": "2026-12-02 12:21 UTC",
  "count": 48,
  "listings": [
   {
@@ -79,6 +79,25 @@
    "first_seen": "2026-11-03"
   },
   {
+   "id": "6d62c852b5",
+   "addr": "734 Chestnut Street - 1 Santa Cruz, CA 95060",
+   "city": "Santa Cruz",
+   "type": "Condo",
+   "beds": 2,
+   "baths": 1.0,
+   "sqft": "",
+   "rent": "$3,465",
+   "avail": "",
+   "pm": "Santa Cruz Rentals (Pacific Sun)",
+   "phone": "(831) 471-2424",
+   "url": "https://pacificsun.managebuilding.com/Resident/public/rentals/71282",
+   "lat": 36.974591,
+   "lon": -122.030944,
+   "approx": false,
+   "summary": "734 Chestnut Street - 1 Santa Cruz, CA 95060 $3,900 available December 31",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "222f70f553",
    "addr": "101 Soquel Ave. #401 Santa Cruz, CA 95060",
    "city": "Santa Cruz",
@@ -155,25 +174,6 @@
    "first_seen": "2026-09-17"
   },
   {
-   "id": "31df245ebd",
-   "addr": "325 Walnut Avenue Santa Cruz, CA 95060",
-   "city": "Santa Cruz",
-   "type": "Condo",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": "600",
-   "rent": "$3,465",
-   "avail": "",
-   "pm": "Santa Cruz Rentals (Pacific Sun)",
-   "phone": "(831) 471-2424",
-   "url": "https://pacificsun.managebuilding.com/Resident/public/rentals/61147",
-   "lat": 36.972334,
-   "lon": -122.031636,
-   "approx": false,
-   "summary": "325 Walnut Avenue Santa Cruz, CA 95060 1 Bed | 1 Bath | 600 sqft This adorable 1-bedroom cottage offers timeless charm with hardwood floors throughout and a cozy built-in dining nook. The spacious liv",
-   "first_seen": "2026-11-16"
-  },
-  {
    "id": "ef42dd8dda",
    "addr": "3282 Winkle Ave., Santa Cruz, CA 95065",
    "city": "Santa Cruz",
@@ -191,25 +191,6 @@
    "approx": false,
    "summary": "Brand New 1 Bed Apartment with Separate Entrance. 3282 Winkle Ave., Santa Cruz, CA 95065 Map",
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "a1ec21530e",
-   "addr": "151 Marine Parade - #2, Santa Cruz, CA 95062",
-   "city": "Santa Cruz",
-   "type": "Apartment",
-   "beds": 1,
-   "baths": 1.0,
-   "sqft": "433",
-   "rent": "$2,500",
-   "avail": "NOW",
-   "pm": "Kendall & Potter",
-   "phone": "",
-   "url": "https://kendallpotter.appfolio.com/listings/detail/e76cdeb4-01ce-4958-9c53-0684ea45b28c",
-   "lat": 36.967461,
-   "lon": -122.005751,
-   "approx": false,
-   "summary": "1BD/1BA Updated Apartment in Seabright!. 151 Marine Parade - #2, Santa Cruz, CA 95062 Map",
-   "first_seen": "2026-10-28"
   },
   {
    "id": "b7ce5971b7",
@@ -300,8 +281,8 @@
    "pm": "Utopia Management",
    "phone": "8315801111",
    "url": "https://utopiamanagement.com/rental-list/property-at-109-jacobs-lane",
-   "lat": 36.97686,
-   "lon": -122.030726,
+   "lat": 36.974809,
+   "lon": -122.029943,
    "approx": true,
    "summary": "109 Jacobs Lane, Santa Cruz, CA",
    "first_seen": "2026-11-26"
@@ -440,6 +421,25 @@
    "first_seen": "2026-11-24"
   },
   {
+   "id": "e12f9b7f48",
+   "addr": "114-116 Maple St. - 114 Maple St #2, Santa Cruz, CA 95060",
+   "city": "Santa Cruz",
+   "type": "Verify type",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": "650",
+   "rent": "$2,550",
+   "avail": "",
+   "pm": "C&C PM",
+   "phone": "",
+   "url": "https://ccpmgmt.appfolio.com/listings/detail/ec61c4da-90e6-4eb0-84ff-24305b472a2e",
+   "lat": 36.969787,
+   "lon": -122.029727,
+   "approx": false,
+   "summary": "Updated One Bedroom near Downtown Santa Cruz!. 114-116 Maple St. - 114 Maple St #2, Santa Cruz, CA 95060 Map",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "3d44e1c4a0",
    "addr": "611 Soquel Ave  - Unit 9, Santa Cruz, CA 95062",
    "city": "Santa Cruz",
@@ -509,8 +509,8 @@
    "pm": "PURE PM SV",
    "phone": "",
    "url": "https://purepmcasv.appfolio.com/listings/detail/dd2484b5-c8a7-489b-8670-5b0cf0be8e32",
-   "lat": 36.973625,
-   "lon": -122.034031,
+   "lat": 36.974408,
+   "lon": -122.032857,
    "approx": true,
    "summary": "Quaint 1Br/1Ba Near Downtown Santa Cruz!. 221 Broadway , Unit C, Santa Cruz, CA 95060 Map",
    "first_seen": "2026-09-24"
@@ -573,6 +573,25 @@
    "first_seen": "2026-11-16"
   },
   {
+   "id": "cadac54a6d",
+   "addr": "206 Hollister Ave.  – 206 Hollister B, Capitola, CA",
+   "city": "Capitola",
+   "type": "Verify type",
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": "",
+   "rent": "$2,600",
+   "avail": "",
+   "pm": "Utopia Management",
+   "phone": "8315801111",
+   "url": "https://utopiamanagement.com/rental-list/property-at-204-hollister-ave-204-hollister-b",
+   "lat": 36.978351,
+   "lon": -121.956385,
+   "approx": true,
+   "summary": "206 Hollister Ave.  – 206 Hollister B, Capitola, CA",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "2e0b8d08a1",
    "addr": "101 Darlington Ln, Soquel, CA 95073",
    "city": "Soquel",
@@ -623,8 +642,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/10645aa8-5fc0-49b6-9fca-f9dda0d77cc1",
-   "lat": 36.979532,
-   "lon": -121.895541,
+   "lat": 36.979029,
+   "lon": -121.898371,
    "approx": true,
    "summary": "Spectacular Furnished Ocean View Townhouse - 3BR/2.5BA. 1316 Via Tornasol , Aptos, CA 95003 Map",
    "first_seen": "2026-07-31"
@@ -642,8 +661,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/fcb679f2-407a-4839-bf7e-0b59dab2f507",
-   "lat": 36.979726,
-   "lon": -121.899751,
+   "lat": 36.973992,
+   "lon": -121.899115,
    "approx": true,
    "summary": "2BD/1BA Seacliff Condo!. 372 Searidge Road - 5, Aptos, CA 95003 Map",
    "first_seen": "2026-11-11"
@@ -661,8 +680,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/f02ac485-03f7-4ffb-a897-5bb88502cf4c",
-   "lat": 36.980904,
-   "lon": -121.90111,
+   "lat": 36.976265,
+   "lon": -121.90093,
    "approx": true,
    "summary": "Highly Sought-After Downstairs 2 Bed / 1 Bath Apartment in Seacliff Gardens. 58 Seacliff Dr., Aptos, CA 95003 Map",
    "first_seen": "2026-11-21"
@@ -718,8 +737,8 @@
    "pm": "Bailey PM",
    "phone": "831-685-8588",
    "url": "https://baileypm.appfolio.com/listings/detail/b4682944-670e-4594-9a45-00471676793f",
-   "lat": 36.978907,
-   "lon": -121.903224,
+   "lat": 36.979728,
+   "lon": -121.901248,
    "approx": true,
    "summary": "Aptos. 142 Bar Harbor Court, Aptos, CA 95003 Map",
    "first_seen": "2026-11-04"
@@ -737,8 +756,8 @@
    "pm": "C&C PM",
    "phone": "",
    "url": "https://ccpmgmt.appfolio.com/listings/detail/337eb092-dbbf-40ec-a566-ede25cc6b8fa",
-   "lat": 36.976753,
-   "lon": -121.900538,
+   "lat": 36.974567,
+   "lon": -121.897988,
    "approx": true,
    "summary": "Spectacular 2 bedroom 1 bath in Aptos. 265 Center Ave Unit B, Aptos, CA 95003 Map",
    "first_seen": "2026-11-21"
@@ -775,8 +794,8 @@
    "pm": "PURE PM SV",
    "phone": "",
    "url": "https://purepmcasv.appfolio.com/listings/detail/88d10fb9-09d1-44b4-8079-0d3a680df45a",
-   "lat": 36.913248,
-   "lon": -121.754638,
+   "lat": 36.909451,
+   "lon": -121.75441,
    "approx": true,
    "summary": "2 Bedrooms and 1.5 Bathrooms duplex unit in the Watsonville area. 122 Buzzard Lagoon Rd, Watsonville, CA 95076 Map",
    "first_seen": "2026-11-13"
@@ -799,25 +818,6 @@
    "approx": false,
    "summary": "***$1,000 MOVE IN BONUS*** Nice, updated upstairs unit in 4-plex; close to shopping, restaurants and parks; new luxury vinyl plank flooring and new carpet (bedrooms); new blinds throughout; kitchen in",
    "first_seen": "2026-11-16"
-  },
-  {
-   "id": "d231d7d650",
-   "addr": "130 Miles Ln Apt D, Watsonville, CA 95076",
-   "city": "Watsonville",
-   "type": "Verify type",
-   "beds": 2,
-   "baths": 1.5,
-   "sqft": "1,200",
-   "rent": "$3,000",
-   "avail": "NOW",
-   "pm": "C&C PM",
-   "phone": "",
-   "url": "https://ccpmgmt.appfolio.com/listings/detail/ef7f9021-df48-4eff-929b-f17f10d64822",
-   "lat": 36.911912,
-   "lon": -121.754192,
-   "approx": true,
-   "summary": "NEW PRICE IMPROVEMENT AND $500 OFF SECOND MONTH'S RENT! Now Available: Spacious 2Bed/1Bath Apt In Watsonville!!. 130 Miles Ln Apt D, Watsonville, CA 95076 Map",
-   "first_seen": "2026-09-01"
   },
   {
    "id": "41b221f67a",
@@ -851,8 +851,8 @@
    "pm": "PMI Santa Cruz",
    "phone": "831-471-7878",
    "url": "https://www.pmisantacruz.com/santa-cruz-homes-for-rent/87/533-primavera-rd-boulder-creek-ca-95006-9634",
-   "lat": 37.127315,
-   "lon": -122.123175,
+   "lat": 37.127209,
+   "lon": -122.122632,
    "approx": true,
    "summary": "Single Family Home. 533 Primavera Rd, Boulder Creek,  95006",
    "first_seen": "2026-10-13"
@@ -889,8 +889,8 @@
    "pm": "Bailey PM",
    "phone": "831-685-8588",
    "url": "https://baileypm.appfolio.com/listings/detail/cb94e2d4-f124-42fc-9f7a-1cc628b27e17",
-   "lat": 36.973789,
-   "lon": -122.033247,
+   "lat": 36.971171,
+   "lon": -122.033013,
    "approx": true,
    "summary": "1-Bed Cabin in Historic Brookdale. 115 Cascade Rd. Unit 8, Brookdale, CA 95007 Map",
    "first_seen": "2026-11-21"
@@ -908,8 +908,8 @@
    "pm": "Bailey PM",
    "phone": "831-685-8588",
    "url": "https://baileypm.appfolio.com/listings/detail/0a32f1b1-bed1-4d41-ae36-c6d931a5e973",
-   "lat": 36.970998,
-   "lon": -122.034687,
+   "lat": 36.976901,
+   "lon": -122.034661,
    "approx": true,
    "summary": "1-Bed Cabin in Historic Brookdale. 11570 Highway 9 - Unit 14, Brookdale, CA 95007 Map",
    "first_seen": "2026-10-09"
