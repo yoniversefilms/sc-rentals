@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 11:17 UTC",
+ "generated": "2026-12-16 06:56 UTC",
  "count": 45,
  "listings": [
   {
@@ -227,7 +227,7 @@
    "lat": 36.967461,
    "lon": -122.005751,
    "approx": false,
-   "summary": "1BD/1BA Updated Apartment in Seabright!. 151 Marine Parade - #3, Santa Cruz, CA 95062 Map",
+   "summary": "MOVE-IN PROMO: $500 OFF FIRST MONTH'S RENT MOVE-IN BY 1/1/27! 1BD/1BA Updated Apartment in Seabright!. 151 Marine Parade - #3, Santa Cruz, CA 95062 Map",
    "first_seen": "2026-10-28"
   },
   {
@@ -243,8 +243,8 @@
    "pm": "Anderson Christie",
    "phone": "",
    "url": "https://andersonchristierealestate.appfolio.com/listings/detail/9f71344a-a050-4df7-91bf-03db194634ef",
-   "lat": 36.972838,
-   "lon": -122.034728,
+   "lat": 36.974208,
+   "lon": -122.02931,
    "approx": true,
    "summary": "2 Bedroom Apartment in the ❤ Westside Santa Cruz. 234 High St, unit 7, Santa Cruz, CA 95060-2650 Map",
    "first_seen": "2026-12-10"
@@ -319,8 +319,8 @@
    "pm": "Utopia Management",
    "phone": "8315801111",
    "url": "https://utopiamanagement.com/rental-list/property-at-109-jacobs-lane",
-   "lat": 36.97586,
-   "lon": -122.032718,
+   "lat": 36.971369,
+   "lon": -122.028577,
    "approx": true,
    "summary": "109 Jacobs Lane, Santa Cruz, CA",
    "first_seen": "2026-11-26"
@@ -362,6 +362,25 @@
    "approx": false,
    "summary": "Completely Remodeled Seabright Stunner 2BR/2BA. 1411 Seabright Avenue - A, Santa Cruz, CA 95062 Map",
    "first_seen": "2026-10-01"
+  },
+  {
+   "id": "1efcc521ae",
+   "addr": "234 High St, unit 4, Santa Cruz, CA 95060-2650",
+   "city": "Santa Cruz",
+   "type": "Verify type",
+   "beds": 2,
+   "baths": 1.0,
+   "sqft": "900",
+   "rent": "Contact for price",
+   "avail": "",
+   "pm": "Anderson Christie",
+   "phone": "",
+   "url": "https://andersonchristierealestate.appfolio.com/listings/detail/242a55eb-a486-4c6c-8ba8-e2ef8633ab87",
+   "lat": 36.97663,
+   "lon": -122.033985,
+   "approx": true,
+   "summary": "RENT $0 BED / BATH 2 bd / 1 ba RENT $0 Square Feet 900 Bed / Bath 2 bd / 1 ba 234 High St, unit 4, Santa Cruz, CA 95060-2650 Map Square Feet: 900 View Details Apply Now. 234 High St, unit 4, Santa Cru",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "b5debecf3c",
@@ -414,8 +433,8 @@
    "pm": "Utopia Management",
    "phone": "8315801111",
    "url": "https://utopiamanagement.com/rental-list/property-at-716-darwin-street-unit-105",
-   "lat": 36.974536,
-   "lon": -122.029322,
+   "lat": 36.970331,
+   "lon": -122.032631,
    "approx": true,
    "summary": "716 Darwin Street – Unit 105, Santa Cruz, CA",
    "first_seen": "2026-12-05"
@@ -528,8 +547,8 @@
    "pm": "PURE PM SV",
    "phone": "",
    "url": "https://purepmcasv.appfolio.com/listings/detail/dd2484b5-c8a7-489b-8670-5b0cf0be8e32",
-   "lat": 36.977644,
-   "lon": -122.032869,
+   "lat": 36.974381,
+   "lon": -122.030951,
    "approx": true,
    "summary": "Quaint 1Br/1Ba Near Downtown Santa Cruz!. 221 Broadway , Unit C, Santa Cruz, CA 95060 Map",
    "first_seen": "2026-09-24"
@@ -547,8 +566,8 @@
    "pm": "Utopia Management",
    "phone": "8315801111",
    "url": "https://utopiamanagement.com/rental-list/property-at-110-kaye-street-unit-11",
-   "lat": 36.97137,
-   "lon": -122.028753,
+   "lat": 36.971373,
+   "lon": -122.034454,
    "approx": true,
    "summary": "110 Kaye Street  Unit 11, Santa Cruz, CA",
    "first_seen": "2026-12-08"
@@ -573,25 +592,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "id": "e48729ade9",
-   "addr": "4530 Opal St. #2 Capitola CA 95010",
-   "city": "Capitola",
-   "type": "Apartment",
-   "beds": 2,
-   "baths": 1.0,
-   "sqft": "",
-   "rent": "$2950",
-   "avail": "Now",
-   "pm": "Santa Cruz Property Mgmt Co",
-   "phone": "831.462.6424",
-   "url": "https://santacruzproperty.com/rental.cfm?id=5291",
-   "lat": 36.970879,
-   "lon": -121.959424,
-   "approx": false,
-   "summary": "Charming Capitola 2 bedroom upstairs unit; desirable Jewel Box neighborhood; walk to shopping, Capitola Village and Jade Street park; spacious rooms; large sunny deck; fresh paint; new carpet througho",
-   "first_seen": "2026-11-16"
-  },
-  {
    "id": "cadac54a6d",
    "addr": "206 Hollister Ave.  – 206 Hollister B, Capitola, CA",
    "city": "Capitola",
@@ -604,8 +604,8 @@
    "pm": "Utopia Management",
    "phone": "8315801111",
    "url": "https://utopiamanagement.com/rental-list/property-at-204-hollister-ave-204-hollister-b",
-   "lat": 36.971331,
-   "lon": -121.956257,
+   "lat": 36.972637,
+   "lon": -121.955734,
    "approx": true,
    "summary": "206 Hollister Ave.  – 206 Hollister B, Capitola, CA",
    "first_seen": "2026-12-02"
@@ -642,8 +642,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/10645aa8-5fc0-49b6-9fca-f9dda0d77cc1",
-   "lat": 36.974307,
-   "lon": -121.902219,
+   "lat": 36.975998,
+   "lon": -121.896762,
    "approx": true,
    "summary": "Spectacular Furnished Ocean View Townhouse - 3BR/2.5BA. 1316 Via Tornasol , Aptos, CA 95003 Map",
    "first_seen": "2026-07-31"
@@ -661,8 +661,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/fcb679f2-407a-4839-bf7e-0b59dab2f507",
-   "lat": 36.977423,
-   "lon": -121.898645,
+   "lat": 36.976831,
+   "lon": -121.902246,
    "approx": true,
    "summary": "2BD/1BA Seacliff Condo!. 372 Searidge Road - 5, Aptos, CA 95003 Map",
    "first_seen": "2026-11-11"
@@ -680,8 +680,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/f02ac485-03f7-4ffb-a897-5bb88502cf4c",
-   "lat": 36.973419,
-   "lon": -121.898702,
+   "lat": 36.976942,
+   "lon": -121.897107,
    "approx": true,
    "summary": "MOVE-IN PROMO: $500 OFF FIRST MONTH'S RENT! Highly Sought-After Downstairs 2 Bed / 1 Bath Apartment in Seacliff Gardens. 58 Seacliff Dr., Aptos, CA 95003 Map",
    "first_seen": "2026-11-21"
@@ -699,8 +699,8 @@
    "pm": "Bailey PM",
    "phone": "",
    "url": "https://baileypm.appfolio.com/listings/detail/c4bc3c86-e2fb-4fc8-bb31-6ce0f6f61500",
-   "lat": 36.974705,
-   "lon": -121.898508,
+   "lat": 36.975042,
+   "lon": -121.899892,
    "approx": true,
    "summary": "Newly Renovated 1-Bedroom Apartment Near Aptos Village. 240 Summa Court, Aptos, CA 95003 Map",
    "first_seen": "2026-12-12"
@@ -718,8 +718,8 @@
    "pm": "C&C PM",
    "phone": "",
    "url": "https://ccpmgmt.appfolio.com/listings/detail/337eb092-dbbf-40ec-a566-ede25cc6b8fa",
-   "lat": 36.980974,
-   "lon": -121.897739,
+   "lat": 36.97438,
+   "lon": -121.903165,
    "approx": true,
    "summary": "Spectacular 2 bedroom 1 bath in Aptos. 265 Center Ave Unit B, Aptos, CA 95003 Map",
    "first_seen": "2026-11-21"
@@ -737,8 +737,8 @@
    "pm": "Anderson Christie",
    "phone": "",
    "url": "https://andersonchristierealestate.appfolio.com/listings/detail/5ec43174-af86-432b-a266-c51b25729e61",
-   "lat": 37.051922,
-   "lon": -122.017517,
+   "lat": 37.053742,
+   "lon": -122.017602,
    "approx": true,
    "summary": "Long-Term Rental in the Heart of Scotts Valley – Walk to Town, Skypark & Middle School!. 211 Bean Creek Road, Unit 6, Scotts Valley, CA 95066 Map",
    "first_seen": "2026-12-04"
@@ -775,8 +775,8 @@
    "pm": "PURE PM SV",
    "phone": "",
    "url": "https://purepmcasv.appfolio.com/listings/detail/88d10fb9-09d1-44b4-8079-0d3a680df45a",
-   "lat": 36.906545,
-   "lon": -121.754025,
+   "lat": 36.912567,
+   "lon": -121.757484,
    "approx": true,
    "summary": "2 Bedrooms and 1.5 Bathrooms duplex unit in the Watsonville area. 122 Buzzard Lagoon Rd, Watsonville, CA 95076 Map",
    "first_seen": "2026-11-13"
@@ -794,8 +794,8 @@
    "pm": "C&C PM",
    "phone": "",
    "url": "https://ccpmgmt.appfolio.com/listings/detail/a36d9fcb-8928-4818-96e5-f535ce76f7c4",
-   "lat": 36.913233,
-   "lon": -121.759213,
+   "lat": 36.913225,
+   "lon": -121.753806,
    "approx": true,
    "summary": "$500 OFF SECOND MONTH'S RENT, SIGN TODAY! Pet Friendly Remodeled Two Bedroom Apartment in Watsonville. 130 Miles Ln Apt A, Watsonville, CA 95076 Map",
    "first_seen": "2026-12-12"
