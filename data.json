@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28 23:43 UTC",
- "count": 48,
+ "generated": "2026-12-29 21:07 UTC",
+ "count": 49,
  "listings": [
   {
    "id": "70ba46c09a",
@@ -243,8 +243,8 @@
    "pm": "Anderson Christie",
    "phone": "",
    "url": "https://andersonchristierealestate.appfolio.com/listings/detail/9f71344a-a050-4df7-91bf-03db194634ef",
-   "lat": 36.973661,
-   "lon": -122.029577,
+   "lat": 36.974143,
+   "lon": -122.027507,
    "approx": true,
    "summary": "2 Bedroom Apartment in the ❤ Westside Santa Cruz. 234 High St, unit 7, Santa Cruz, CA 95060-2650 Map",
    "first_seen": "2026-12-10"
@@ -395,8 +395,8 @@
    "pm": "Utopia Management",
    "phone": "8315801111",
    "url": "https://utopiamanagement.com/rental-list/property-at-109-jacobs-lane",
-   "lat": 36.977028,
-   "lon": -122.028808,
+   "lat": 36.974453,
+   "lon": -122.030835,
    "approx": true,
    "summary": "109 Jacobs Lane, Santa Cruz, CA",
    "first_seen": "2026-11-26"
@@ -573,6 +573,25 @@
    "first_seen": "2026-09-17"
   },
   {
+   "id": "39f24bee60",
+   "addr": "171 13th Ave, Santa Cruz, CA",
+   "city": "Santa Cruz",
+   "type": "Verify type",
+   "beds": 1,
+   "baths": 1.5,
+   "sqft": "",
+   "rent": "$3,850",
+   "avail": "",
+   "pm": "Utopia Management",
+   "phone": "8315801111",
+   "url": "https://utopiamanagement.com/rental-list/property-at-171-13th-ave",
+   "lat": 36.961318,
+   "lon": -121.994826,
+   "approx": false,
+   "summary": "171 13th Ave, Santa Cruz, CA",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "25ae6fc80f",
    "addr": "2131 Delaware, Santa Cruz, CA 95060",
    "city": "Santa Cruz",
@@ -623,8 +642,8 @@
    "pm": "Bailey PM",
    "phone": "831-685-8588",
    "url": "https://baileypm.appfolio.com/listings/detail/44d84051-593b-46c6-99c5-06cb8845a56c",
-   "lat": 36.971965,
-   "lon": -121.950168,
+   "lat": 36.973764,
+   "lon": -121.957214,
    "approx": true,
    "summary": "Heart of Capitola. 4490 Diamond St Unit 4, Capitola, CA 95010 Map",
    "first_seen": "2026-12-18"
@@ -642,8 +661,8 @@
    "pm": "Utopia Management",
    "phone": "8315801111",
    "url": "https://utopiamanagement.com/rental-list/property-at-204-hollister-ave-204-hollister-b",
-   "lat": 36.975881,
-   "lon": -121.954274,
+   "lat": 36.97626,
+   "lon": -121.954617,
    "approx": true,
    "summary": "206 Hollister Ave.  – 206 Hollister B, Capitola, CA",
    "first_seen": "2026-12-02"
@@ -680,8 +699,8 @@
    "pm": "Bailey PM",
    "phone": "831-685-8588",
    "url": "https://baileypm.appfolio.com/listings/detail/a93f8a81-f620-4c8f-ab95-4fa01de7f502",
-   "lat": 36.979055,
-   "lon": -121.902188,
+   "lat": 36.973664,
+   "lon": -121.899794,
    "approx": true,
    "summary": "Two Story Aptos Home. 288 Dry Creek Rd, Aptos, CA 95003 Map",
    "first_seen": "2026-12-19"
@@ -718,8 +737,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/fcb679f2-407a-4839-bf7e-0b59dab2f507",
-   "lat": 36.979763,
-   "lon": -121.89669,
+   "lat": 36.976852,
+   "lon": -121.902673,
    "approx": true,
    "summary": "2BD/1BA Seacliff Condo!. 372 Searidge Road - 5, Aptos, CA 95003 Map",
    "first_seen": "2026-12-19"
@@ -737,8 +756,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/8e90e5bd-162f-4c90-8a06-f92fb04678ea",
-   "lat": 36.979825,
-   "lon": -121.899549,
+   "lat": 36.975944,
+   "lon": -121.902505,
    "approx": true,
    "summary": "Spacious Seacliff Living – 2BD/1BA with Private Backyard, & Garage!. 236 North Avenue - B, Aptos, CA 95003 Map",
    "first_seen": "2026-12-22"
@@ -756,8 +775,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/ca6a13d3-b461-40db-8767-d74280595df1",
-   "lat": 36.976791,
-   "lon": -121.90293,
+   "lat": 36.974281,
+   "lon": -121.903089,
    "approx": true,
    "summary": "Coastal Living in Seacliff – Charming 2BD/1BA with Private Backyard!. 236 North Avenue - A, Aptos, CA 95003 Map",
    "first_seen": "2026-12-22"
@@ -775,8 +794,8 @@
    "pm": "Kendall & Potter",
    "phone": "",
    "url": "https://kendallpotter.appfolio.com/listings/detail/25fa6b5a-ae74-4c8c-a87e-457248a8bcb9",
-   "lat": 36.975875,
-   "lon": -121.903088,
+   "lat": 36.977121,
+   "lon": -121.902332,
    "approx": true,
    "summary": "Stunningly Updated 2 Bed/1 Bath in Seacliff. 86 Seacliff Dr. , Aptos, CA 95003 Map",
    "first_seen": "2026-12-19"
@@ -794,8 +813,8 @@
    "pm": "C&C PM",
    "phone": "",
    "url": "https://ccpmgmt.appfolio.com/listings/detail/337eb092-dbbf-40ec-a566-ede25cc6b8fa",
-   "lat": 36.978765,
-   "lon": -121.902417,
+   "lat": 36.980304,
+   "lon": -121.897357,
    "approx": true,
    "summary": "Spectacular 2 bedroom 1 bath in Aptos. 265 Center Ave Unit B, Aptos, CA 95003 Map",
    "first_seen": "2026-11-21"
@@ -813,8 +832,8 @@
    "pm": "Anderson Christie",
    "phone": "",
    "url": "https://andersonchristierealestate.appfolio.com/listings/detail/5ec43174-af86-432b-a266-c51b25729e61",
-   "lat": 37.053526,
-   "lon": -122.013082,
+   "lat": 37.054424,
+   "lon": -122.013864,
    "approx": true,
    "summary": "Long-Term Rental in the Heart of Scotts Valley – Walk to Town, Skypark & Middle School!. 211 Bean Creek Road, Unit 6, Scotts Valley, CA 95066 Map",
    "first_seen": "2026-12-04"
@@ -832,8 +851,8 @@
    "pm": "PURE PM SV",
    "phone": "",
    "url": "https://purepmcasv.appfolio.com/listings/detail/88d10fb9-09d1-44b4-8079-0d3a680df45a",
-   "lat": 36.90755,
-   "lon": -121.758984,
+   "lat": 36.913982,
+   "lon": -121.757676,
    "approx": true,
    "summary": "2 Bedrooms and 1.5 Bathrooms duplex unit in the Watsonville area. 122 Buzzard Lagoon Rd, Watsonville, CA 95076 Map",
    "first_seen": "2026-11-13"
@@ -908,8 +927,8 @@
    "pm": "Bailey PM",
    "phone": "831-685-8588",
    "url": "https://baileypm.appfolio.com/listings/detail/b2caefee-249f-4c3c-850d-e2c3d6538455",
-   "lat": 36.973431,
-   "lon": -122.029121,
+   "lat": 36.974969,
+   "lon": -122.029116,
    "approx": true,
    "summary": "La Selva Beach. 416 Altivo Dr, La Selva Beach, CA 95076 Map",
    "first_seen": "2026-12-19"
